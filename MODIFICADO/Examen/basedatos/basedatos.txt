@@ -1639,3 +1639,284 @@ BEGIN
     END CATCH;
 END;
 GO
+
+
+USE ExamenDB;
+GO
+
+SET XACT_ABORT ON;
+
+BEGIN TRY
+    BEGIN TRANSACTION;
+
+    -- PREGUNTA 1
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 15 + 8?');
+
+    DECLARE @P INT = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '21', 0, 1),
+    (@P, '23', 1, 1),
+    (@P, '24', 0, 1),
+    (@P, '25', 0, 1);
+
+    -- PREGUNTA 2
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 30 - 12?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '16', 0, 1),
+    (@P, '17', 0, 1),
+    (@P, '18', 1, 1),
+    (@P, '20', 0, 1);
+
+    -- PREGUNTA 3
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 6 × 7?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '36', 0, 1),
+    (@P, '40', 0, 1),
+    (@P, '42', 1, 1),
+    (@P, '48', 0, 1);
+
+    -- PREGUNTA 4
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 56 ÷ 8?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '6', 0, 1),
+    (@P, '7', 1, 1),
+    (@P, '8', 0, 1),
+    (@P, '9', 0, 1);
+
+    -- PREGUNTA 5
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 125 + 75?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '175', 0, 1),
+    (@P, '190', 0, 1),
+    (@P, '200', 1, 1),
+    (@P, '225', 0, 1);
+
+    -- PREGUNTA 6
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 90 - 35?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '45', 0, 1),
+    (@P, '55', 1, 1),
+    (@P, '65', 0, 1),
+    (@P, '75', 0, 1);
+
+    -- PREGUNTA 7
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 9 × 8?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '64', 0, 1),
+    (@P, '72', 1, 1),
+    (@P, '81', 0, 1),
+    (@P, '89', 0, 1);
+
+    -- PREGUNTA 8
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 144 ÷ 12?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '10', 0, 1),
+    (@P, '11', 0, 1),
+    (@P, '12', 1, 1),
+    (@P, '14', 0, 1);
+
+    -- PREGUNTA 9
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 47 + 36?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '73', 0, 1),
+    (@P, '81', 0, 1),
+    (@P, '83', 1, 1),
+    (@P, '93', 0, 1);
+
+    -- PREGUNTA 10
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 100 - 64?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '34', 0, 1),
+    (@P, '36', 1, 1),
+    (@P, '38', 0, 1),
+    (@P, '46', 0, 1);
+
+    -- PREGUNTA 11
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 12 × 5?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '50', 0, 1),
+    (@P, '55', 0, 1),
+    (@P, '60', 1, 1),
+    (@P, '65', 0, 1);
+
+    -- PREGUNTA 12
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 81 ÷ 9?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '7', 0, 1),
+    (@P, '8', 0, 1),
+    (@P, '9', 1, 1),
+    (@P, '10', 0, 1);
+
+    -- PREGUNTA 13
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 235 + 115?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '340', 0, 1),
+    (@P, '350', 1, 1),
+    (@P, '360', 0, 1),
+    (@P, '370', 0, 1);
+
+    -- PREGUNTA 14
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 200 - 85?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '105', 0, 1),
+    (@P, '115', 1, 1),
+    (@P, '125', 0, 1),
+    (@P, '135', 0, 1);
+
+    -- PREGUNTA 15
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 15 × 4?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '45', 0, 1),
+    (@P, '50', 0, 1),
+    (@P, '60', 1, 1),
+    (@P, '65', 0, 1);
+
+    -- PREGUNTA 16
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 225 ÷ 15?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '12', 0, 1),
+    (@P, '13', 0, 1),
+    (@P, '15', 1, 1),
+    (@P, '18', 0, 1);
+
+    -- PREGUNTA 17
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 68 + 27?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '85', 0, 1),
+    (@P, '95', 1, 1),
+    (@P, '96', 0, 1),
+    (@P, '105', 0, 1);
+
+    -- PREGUNTA 18
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 150 - 75?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '65', 0, 1),
+    (@P, '70', 0, 1),
+    (@P, '75', 1, 1),
+    (@P, '85', 0, 1);
+
+    -- PREGUNTA 19
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 11 × 11?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '111', 0, 1),
+    (@P, '120', 0, 1),
+    (@P, '121', 1, 1),
+    (@P, '131', 0, 1);
+
+    -- PREGUNTA 20
+    INSERT INTO dbo.Pregunta (Descripcion)
+    VALUES ('¿Cuánto es 168 ÷ 12?');
+
+    SET @P = SCOPE_IDENTITY();
+
+    INSERT INTO dbo.Respuesta (IdPregunta, Descripcion, Correcta, Activa)
+    VALUES
+    (@P, '12', 0, 1),
+    (@P, '13', 0, 1),
+    (@P, '14', 1, 1),
+    (@P, '16', 0, 1);
+
+    COMMIT TRANSACTION;
+
+    PRINT 'Se insertaron correctamente las 20 preguntas y sus 80 respuestas.';
+END TRY
+BEGIN CATCH
+    IF @@TRANCOUNT > 0
+        ROLLBACK TRANSACTION;
+
+    THROW;
+END CATCH;
+GO

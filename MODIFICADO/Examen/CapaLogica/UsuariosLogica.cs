@@ -104,5 +104,30 @@ namespace Examen.CapaLogica
 
             return diferencia == 0;
         }
+        public string GenerarHash(string contrasena)
+        {
+            const int iteraciones = 100000;
+
+            byte[] salt = new byte[16];
+
+            using (var generador = RandomNumberGenerator.Create())
+            {
+                generador.GetBytes(salt);
+            }
+
+            using (var pbkdf2 = new Rfc2898DeriveBytes(
+                contrasena,
+                salt,
+                iteraciones,
+                HashAlgorithmName.SHA256))
+            {
+                byte[] hash = pbkdf2.GetBytes(32);
+
+                return "PBKDF2-SHA256$" +
+                       iteraciones + "$" +
+                       Convert.ToBase64String(salt) + "$" +
+                       Convert.ToBase64String(hash);
+            }
+        }
     }
 }

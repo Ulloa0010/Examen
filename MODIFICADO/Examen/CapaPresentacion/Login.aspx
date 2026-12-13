@@ -9,7 +9,7 @@
     <title>Iniciar sesión - Plataforma de Exámenes</title>
 
     <style>
-        * {
+        * {  
             box-sizing: border-box;
         }
 

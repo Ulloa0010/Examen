@@ -7,9 +7,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Examen</title>
-    <link href="../css/Preguntas.css" rel="stylesheet" />
+    <link href="../css/Estilos.css" rel="stylesheet" />
 </head>
-<body class="exam-page">
+<body class="pagina-examen">
     <form id="form1" runat="server" class="exam-form">
 
         <header class="exam-header">

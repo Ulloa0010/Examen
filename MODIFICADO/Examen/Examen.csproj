@@ -68,22 +68,32 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="basedatos\basedatos.txt" />
+    <Content Include="CapaPresentacion\CatalogoRoles.aspx" />
     <Content Include="CapaPresentacion\Inicio.aspx" />
     <Content Include="CapaPresentacion\Login.aspx" />
     <Content Include="CapaPresentacion\Menu.aspx" />
     <Content Include="CapaPresentacion\Notafinal.aspx" />
     <Content Include="CapaPresentacion\Preguntas.aspx" />
     <Content Include="css\Estilos.css" />
-    <Content Include="css\Preguntas.css" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CapaDatos\Pregunta.cs" />
     <Compile Include="CapaDatos\Respuesta.cs" />
+    <Compile Include="CapaDatos\Rol.cs" />
+    <Compile Include="CapaDatos\RolesDatos.cs" />
     <Compile Include="CapaDatos\Usuario.cs" />
     <Compile Include="CapaDatos\DBconn.cs" />
     <Compile Include="CapaLogica\Examen_Logica.cs" />
+    <Compile Include="CapaLogica\RolesLogica.cs" />
     <Compile Include="CapaLogica\UsuariosLogica.cs" />
+    <Compile Include="CapaPresentacion\CatalogoRoles.aspx.cs">
+      <DependentUpon>CatalogoRoles.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoRoles.aspx.designer.cs">
+      <DependentUpon>CatalogoRoles.aspx</DependentUpon>
+    </Compile>
     <Compile Include="CapaPresentacion\Inicio.aspx.cs">
       <DependentUpon>Inicio.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
