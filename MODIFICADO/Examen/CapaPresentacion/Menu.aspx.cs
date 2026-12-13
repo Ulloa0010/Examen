@@ -11,7 +11,33 @@ namespace Examen.CapaPresentacion
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+            if (Session["IdUsuario"] == null)
+            {
+                Response.Redirect("Login.aspx", false);
+                Context.ApplicationInstance.CompleteRequest();
+                return;
+            }
 
+            if (!IsPostBack)
+            {
+                string rol = Session["Rol"]?.ToString();
+
+                pnlAdministracion.Visible =
+                    string.Equals(
+                        rol,
+                        "Administrador",
+                        StringComparison.OrdinalIgnoreCase
+                    );
+            }
+        }
+
+        protected void btnCerrarSesion_Click(object sender, EventArgs e)
+        {
+            Session.Clear();
+            Session.Abandon();
+
+            Response.Redirect("Login.aspx", false);
+            Context.ApplicationInstance.CompleteRequest();
         }
     }
 }

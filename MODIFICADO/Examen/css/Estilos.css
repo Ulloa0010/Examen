@@ -1,2 +1,134 @@
-﻿body {
+﻿
+:root {
+    --primary: #1d4ed8;
+    --primary-dark: #1e3a8a;
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(135deg, #eff6ff, var(--background), #e2e8f0);
+}
+
+.resultado-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 48px);
+}
+
+.resultado-card {
+    width: 100%;
+    max-width: 600px;
+    padding: 36px;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+    .resultado-card h1 {
+        margin: 0 0 10px;
+        color: var(--primary-dark);
+        font-size: 2rem;
+    }
+
+    .resultado-card > p {
+        color: var(--muted);
+    }
+
+.nota-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 28px 0;
+    padding: 24px;
+    background: #dbeafe;
+    border-radius: 14px;
+}
+
+    .nota-container span {
+        color: var(--primary-dark);
+        font-weight: 600;
+    }
+
+.nota-valor {
+    color: var(--primary-dark);
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+.resultado-detalles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.detalle {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 8px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+    .detalle span:first-child {
+        color: var(--muted);
+        font-size: 0.85rem;
+    }
+
+    .detalle span:last-child {
+        color: var(--primary-dark);
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+.resultado-mensaje {
+    display: block;
+    margin: 20px 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.btn-principal {
+    width: 100%;
+    padding: 14px 20px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    background: var(--primary);
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+    .btn-principal:hover {
+        background: var(--primary-dark);
+    }
+
+@media (max-width: 520px) {
+    .resultado-card {
+        padding: 24px 18px;
+    }
+
+    .resultado-detalles {
+        grid-template-columns: 1fr;
+    }
 }
