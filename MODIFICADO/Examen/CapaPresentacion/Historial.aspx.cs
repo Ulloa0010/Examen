@@ -44,6 +44,8 @@ namespace Examen.CapaPresentacion
                     historial = logica.HistorialEstudiante(idUsuario);
                 }
 
+                gvHistorial.Columns[1].Visible = (rol == "Administrador");
+
                 gvHistorial.DataSource = historial;
                 gvHistorial.DataBind();
 

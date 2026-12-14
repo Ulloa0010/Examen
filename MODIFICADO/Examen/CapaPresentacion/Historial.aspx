@@ -34,25 +34,28 @@
                             <Columns>
                                 <asp:BoundField DataField="IdExamen"
                                     HeaderText="N.º de examen" />
-
+    
+                                <asp:BoundField DataField="Correo"
+                                    HeaderText="Correo del estudiante" />
+    
                                 <asp:BoundField DataField="FechaInicio"
                                     HeaderText="Fecha de inicio"
                                     DataFormatString="{0:dd/MM/yyyy HH:mm}" />
-
+    
                                 <asp:BoundField DataField="FechaFinalizacion"
                                     HeaderText="Fecha de finalización"
                                     DataFormatString="{0:dd/MM/yyyy HH:mm}" />
-
+    
                                 <asp:BoundField DataField="Nota"
                                     HeaderText="Nota"
                                     DataFormatString="{0:0.00}" />
-
+    
                                 <asp:BoundField DataField="Estado"
                                     HeaderText="Estado" />
-
+    
                                 <asp:BoundField DataField="TotalPreguntas"
                                     HeaderText="Total" />
-
+    
                                 <asp:BoundField DataField="Correctas"
                                     HeaderText="Correctas" />
 
