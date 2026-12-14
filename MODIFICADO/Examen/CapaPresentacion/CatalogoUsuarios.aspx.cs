@@ -182,7 +182,10 @@ namespace Examen.CapaPresentacion
             ddlPersona.Enabled = true;
 
             if (ddlPersona.Items.Count > 0)
-                ddlPersona.SelectedIndex = 0;
+                ddlPersona.ClearSelection();
+
+            if (ddlPersona.Items.FindByValue("") != null)
+                ddlPersona.Items.FindByValue("").Selected = true;
 
             if (ddlRol.Items.Count > 0)
                 ddlRol.SelectedIndex = 0;

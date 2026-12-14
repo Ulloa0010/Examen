@@ -73,6 +73,7 @@
     <Content Include="CapaPresentacion\CatalogoRoles.aspx" />
     <Content Include="CapaPresentacion\CatalogoTipos.aspx" />
     <Content Include="CapaPresentacion\CatalogoUsuarios.aspx" />
+    <Content Include="CapaPresentacion\Historial.aspx" />
     <Content Include="CapaPresentacion\Inicio.aspx" />
     <Content Include="CapaPresentacion\Login.aspx" />
     <Content Include="CapaPresentacion\Menu.aspx" />
@@ -135,6 +136,13 @@
     </Compile>
     <Compile Include="CapaPresentacion\CatalogoUsuarios.aspx.designer.cs">
       <DependentUpon>CatalogoUsuarios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CapaPresentacion\Historial.aspx.cs">
+      <DependentUpon>Historial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\Historial.aspx.designer.cs">
+      <DependentUpon>Historial.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\Inicio.aspx.cs">
       <DependentUpon>Inicio.aspx</DependentUpon>

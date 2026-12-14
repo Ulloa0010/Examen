@@ -58,7 +58,7 @@ namespace Examen.CapaLogica
             if (usuario == null || usuario.IdUsuario <= 0)
                 throw new Exception("El usuario seleccionado no es válido.");
 
-            ValidarUsuario(usuario);
+            ValidarUsuario(usuario, false);
 
             usuario.Correo = usuario.Correo.Trim();
 
@@ -78,12 +78,12 @@ namespace Examen.CapaLogica
             datos.Eliminar(idUsuario);
         }
 
-        private void ValidarUsuario(Usuario usuario)
+        private void ValidarUsuario(Usuario usuario, bool validarPersona = true)
         {
             if (usuario == null)
                 throw new Exception("Los datos del usuario son obligatorios.");
 
-            if (usuario.IdPersona <= 0)
+            if (validarPersona && usuario.IdPersona <= 0)
                 throw new Exception("Debe seleccionar una persona.");
 
             if (usuario.IdRol <= 0)

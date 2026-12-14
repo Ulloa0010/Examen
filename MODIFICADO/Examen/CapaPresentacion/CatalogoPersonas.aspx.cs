@@ -94,9 +94,9 @@ namespace Examen.CapaPresentacion
                 LimpiarFormulario();
                 CargarPersonas();
             }
-            catch (Exception)
+            catch (Exception ex)
             {
-                lblMensaje.Text = "No fue posible guardar la persona. Verifique los datos.";
+                lblMensaje.Text = ex.Message;
             }
         }
 

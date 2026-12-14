@@ -8,6 +8,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Administración de preguntas</title>
     <link href="../css/Estilos.css" rel="stylesheet" />
+    <script type="text/javascript">
+    function marcarRespuestaCorrecta(seleccionada) {
+        var radios = document.querySelectorAll(
+            'input[type="radio"][id*="rbCorrecta"]'
+        );
+
+        radios.forEach(function (radio) {
+            if (radio !== seleccionada) {
+                radio.checked = false;
+            }
+        });
+    }
+</script>
 </head>
 <body class="pagina-roles">
     <form id="form1" runat="server">
@@ -64,13 +77,13 @@
                                     </asp:TextBox>
 
                                     <div class="opciones-respuesta">
-
                                         <asp:RadioButton ID="rbCorrecta"
                                             runat="server"
                                             GroupName="RespuestaCorrecta"
                                             Checked='<%# Convert.ToBoolean(Eval("Correcta")) %>'
-                                            Text="Respuesta correcta" />
-
+                                            Text="Respuesta correcta"
+                                            onclick="marcarRespuestaCorrecta(this)" />
+                                        
                                         <asp:CheckBox ID="chkRespuestaActiva"
                                             runat="server"
                                             Checked='<%# Convert.ToBoolean(Eval("Activa")) %>'

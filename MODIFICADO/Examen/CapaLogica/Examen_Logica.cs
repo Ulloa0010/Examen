@@ -38,5 +38,14 @@ namespace Examen.CapaLogica
         {
             return datos.FinalizarExamen(idUsuario, idExamen);
         }
+        public DataTable HistorialEstudiante(int idUsuario)
+        {
+            return datos.HistorialEstudiante(idUsuario);
+        }
+
+        public DataTable HistorialAdministrador(int idUsuarioAdministrador)
+        {
+            return datos.HistorialAdministrador(idUsuarioAdministrador);
+        }
     }
 }

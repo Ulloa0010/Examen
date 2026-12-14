@@ -39,11 +39,10 @@
                     <p>Accede a los exámenes disponibles y responde sus preguntas.</p>
                     <a href="Preguntas.aspx" class="card-button">Comenzar</a>
                 </article>
-
                 <article class="card">
                     <h3>Mis resultados</h3>
                     <p>Consulta tus calificaciones y el historial de tus exámenes.</p>
-                    <a href="Notafinal.aspx" class="card-button">Consultar</a>
+                    <a href="Historial.aspx" class="card-button">Consultar</a
                 </article>
 
                 <article class="card">

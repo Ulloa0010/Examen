@@ -158,5 +158,51 @@ namespace Examen.CapaDatos
 
             return resultado;
         }
+
+        public DataTable HistorialEstudiante(int idUsuario)
+        {
+            DataTable historial = new DataTable();
+
+            using (SqlConnection conexion = DBconn.ObtenerConexion())
+            using (SqlCommand comando = new SqlCommand(
+                "usp_Examen_HistorialEstudiante", conexion))
+            {
+                comando.CommandType = CommandType.StoredProcedure;
+
+                comando.Parameters.Add("@IdUsuario", SqlDbType.Int)
+                    .Value = idUsuario;
+
+                using (SqlDataAdapter adaptador =
+                    new SqlDataAdapter(comando))
+                {
+                    adaptador.Fill(historial);
+                }
+            }
+
+            return historial;
+        }
+
+        public DataTable HistorialAdministrador(int idUsuarioAdministrador)
+        {
+            DataTable historial = new DataTable();
+
+            using (SqlConnection conexion = DBconn.ObtenerConexion())
+            using (SqlCommand comando = new SqlCommand(
+                "usp_Examen_HistorialAdministrador", conexion))
+            {
+                comando.CommandType = CommandType.StoredProcedure;
+
+                comando.Parameters.Add("@IdUsuarioAdministrador", SqlDbType.Int)
+                    .Value = idUsuarioAdministrador;
+
+                using (SqlDataAdapter adaptador =
+                    new SqlDataAdapter(comando))
+                {
+                    adaptador.Fill(historial);
+                }
+            }
+
+            return historial;
+        }
     }
 }
