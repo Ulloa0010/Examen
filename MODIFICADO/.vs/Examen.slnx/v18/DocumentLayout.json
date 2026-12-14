@@ -3,19 +3,115 @@
   "WorkspaceRootPath": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capalogica\\examen_logica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\examen_logica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\preguntas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\examendatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\examendatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\preguntas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\preguntas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\preguntas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\preguntas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogoroles.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogopreguntas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogopreguntas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogopreguntas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogopreguntas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogousuarios.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogousuarios.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogousuarios.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogousuarios.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capalogica\\preguntaslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\preguntaslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\preguntasdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\preguntasdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\personasdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\personasdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\usuariosdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\usuariosdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogopersonas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogopersonas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capalogica\\personaslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\personaslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capalogica\\roleslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\roleslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogopersonas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogopersonas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capalogica\\usuarioslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\usuarioslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogotipos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogotipos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogotipos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogotipos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\catalogoroles.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogoroles.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\catalogoroles.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capalogica\\tipologica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\tipologica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\tipodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\tipodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\tipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\tipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capadatos\\rolesdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\rolesdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capadatos\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\catalogoroles.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\catalogoroles.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -23,31 +119,11 @@
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\notafinal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\preguntas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\preguntas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capalogica\\usuarioslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\usuarioslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capadatos\\rolesdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capadatos\\rolesdatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capalogica\\roleslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capalogica\\roleslogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\basedatos\\basedatos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\basedatos\\basedatos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\basedatos\\basedatos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
@@ -55,7 +131,7 @@
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\css\\estilos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|c:\\users\\isaac\\onedrive\\desktop\\examen\\banco-master\\banco-master\\modificado\\examen\\capapresentacion\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\examen\\capapresentacion\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{CB334A39-E5A4-4070-904F-BE838CFA3E8F}|Examen\\Examen.csproj|solutionrelative:examen\\capapresentacion\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
@@ -70,8 +146,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Examen_Logica.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\Examen_Logica.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaLogica\\Examen_Logica.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\Examen_Logica.cs",
+              "RelativeToolTip": "Examen\\CapaLogica\\Examen_Logica.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:25:29.454Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
@@ -102,21 +192,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CatalogoRoles.aspx",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx",
-              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoRoles.aspx",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx",
-              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoRoles.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-12-13T20:46:10.445Z",
+              "DocumentIndex": 1,
+              "Title": "ExamenDatos.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\ExamenDatos.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\ExamenDatos.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\ExamenDatos.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\ExamenDatos.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAmwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:27:38.787Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "CatalogoPreguntas.aspx",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPreguntas.aspx",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoPreguntas.aspx",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPreguntas.aspx",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoPreguntas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T01:13:36.694Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Preguntas.aspx",
               "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Preguntas.aspx",
               "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Preguntas.aspx",
@@ -130,57 +234,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Rol.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Rol.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaDatos\\Rol.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Rol.cs",
-              "RelativeToolTip": "Examen\\CapaDatos\\Rol.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Preguntas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Preguntas.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Preguntas.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Preguntas.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\Preguntas.aspx.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAmwPoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:43:21.557Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CatalogoRoles.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
-              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAiwHQAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:46:37.189Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Notafinal.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Notafinal.aspx.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Notafinal.aspx.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Notafinal.aspx.cs",
-              "RelativeToolTip": "Examen\\CapaPresentacion\\Notafinal.aspx.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:24:38.079Z",
+              "WhenOpened": "2026-12-13T05:42:52.182Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Preguntas.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Preguntas.aspx.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Preguntas.aspx.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Preguntas.aspx.cs",
-              "RelativeToolTip": "Examen\\CapaPresentacion\\Preguntas.aspx.cs",
-              "ViewState": "AgIAAN4AAAAAAAAAAAAQwPgAAAAFAAAAAAAAAA==",
+              "Title": "CatalogoPreguntas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPreguntas.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoPreguntas.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPreguntas.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoPreguntas.aspx.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAmwEABAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T05:42:52.182Z",
+              "WhenOpened": "2026-12-14T01:16:23.155Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -201,6 +277,312 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "CatalogoUsuarios.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoUsuarios.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoUsuarios.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoUsuarios.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoUsuarios.aspx.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAcwAEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:26:35.041Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CatalogoUsuarios.aspx",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoUsuarios.aspx",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoUsuarios.aspx",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoUsuarios.aspx",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoUsuarios.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T00:26:08.313Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PreguntasLogica.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\PreguntasLogica.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaLogica\\PreguntasLogica.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\PreguntasLogica.cs",
+              "RelativeToolTip": "Examen\\CapaLogica\\PreguntasLogica.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAmwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:12:44.888Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PreguntasDatos.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\PreguntasDatos.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\PreguntasDatos.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\PreguntasDatos.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\PreguntasDatos.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAcwIkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T01:11:53.63Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsuariosDatos.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\UsuariosDatos.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\UsuariosDatos.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\UsuariosDatos.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\UsuariosDatos.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:23:59.571Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PersonasDatos.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\PersonasDatos.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\PersonasDatos.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\PersonasDatos.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\PersonasDatos.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:16:32.337Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RolesLogica.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\RolesLogica.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaLogica\\RolesLogica.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\RolesLogica.cs",
+              "RelativeToolTip": "Examen\\CapaLogica\\RolesLogica.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:45:19.799Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PersonasLogica.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\PersonasLogica.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaLogica\\PersonasLogica.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\PersonasLogica.cs",
+              "RelativeToolTip": "Examen\\CapaLogica\\PersonasLogica.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAqwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:17:01.958Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CatalogoPersonas.aspx",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPersonas.aspx",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoPersonas.aspx",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPersonas.aspx",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoPersonas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T00:18:19.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CatalogoPersonas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPersonas.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoPersonas.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoPersonas.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoPersonas.aspx.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAiwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:18:34.943Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsuariosLogica.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\UsuariosLogica.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaLogica\\UsuariosLogica.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\UsuariosLogica.cs",
+              "RelativeToolTip": "Examen\\CapaLogica\\UsuariosLogica.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAqwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:59:00.421Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CatalogoTipos.aspx",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoTipos.aspx",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoTipos.aspx",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoTipos.aspx",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoTipos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T00:07:14.228Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Persona.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\Persona.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Persona.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:13:45.222Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CatalogoTipos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoTipos.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoTipos.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoTipos.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoTipos.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:07:36.435Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TipoLogica.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\TipoLogica.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaLogica\\TipoLogica.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\TipoLogica.cs",
+              "RelativeToolTip": "Examen\\CapaLogica\\TipoLogica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:06:13.276Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TipoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\TipoDatos.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\TipoDatos.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\TipoDatos.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\TipoDatos.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAqwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:05:52.485Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CatalogoRoles.aspx",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoRoles.aspx",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoRoles.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-13T20:46:10.445Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Tipo.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Tipo.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\Tipo.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Tipo.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\Tipo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:04:52.433Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Rol.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\Rol.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\Rol.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:43:21.557Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RolesDatos.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\RolesDatos.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaDatos\\RolesDatos.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\RolesDatos.cs",
+              "RelativeToolTip": "Examen\\CapaDatos\\RolesDatos.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAiwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:43:55.572Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CatalogoRoles.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\CatalogoRoles.aspx.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAiwHQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:46:37.189Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Notafinal.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Notafinal.aspx.cs",
+              "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Notafinal.aspx.cs",
+              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Notafinal.aspx.cs",
+              "RelativeToolTip": "Examen\\CapaPresentacion\\Notafinal.aspx.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:24:38.079Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
               "Title": "Login.aspx",
               "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Login.aspx",
               "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Login.aspx",
@@ -209,54 +591,11 @@
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-12-13T21:06:42.034Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UsuariosLogica.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\UsuariosLogica.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaLogica\\UsuariosLogica.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\UsuariosLogica.cs",
-              "RelativeToolTip": "Examen\\CapaLogica\\UsuariosLogica.cs",
-              "ViewState": "AgIAAGoAAAAAAAAAAAAAAIQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:59:00.421Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "RolesDatos.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\RolesDatos.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaDatos\\RolesDatos.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaDatos\\RolesDatos.cs",
-              "RelativeToolTip": "Examen\\CapaDatos\\RolesDatos.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:43:55.572Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "RolesLogica.cs",
-              "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\RolesLogica.cs",
-              "RelativeDocumentMoniker": "Examen\\CapaLogica\\RolesLogica.cs",
-              "ToolTip": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaLogica\\RolesLogica.cs",
-              "RelativeToolTip": "Examen\\CapaLogica\\RolesLogica.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAqwDMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:45:19.799Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 30,
               "Title": "basedatos.txt",
               "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\basedatos\\basedatos.txt",
               "RelativeDocumentMoniker": "Examen\\basedatos\\basedatos.txt",
@@ -265,12 +604,11 @@
               "ViewState": "AgIAAGQHAAAAAAAAAAAiwIEHAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2026-12-13T22:55:07.361Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 31,
               "Title": "Estilos.css",
               "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\css\\Estilos.css",
               "RelativeDocumentMoniker": "Examen\\css\\Estilos.css",
@@ -279,12 +617,11 @@
               "ViewState": "AgIAAPICAAAAAAAAAAAQwAIDAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-12-13T19:42:13.665Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 32,
               "Title": "Menu.aspx",
               "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Menu.aspx",
               "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Menu.aspx",
@@ -293,12 +630,11 @@
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-12-13T22:06:18.594Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 33,
               "Title": "Notafinal.aspx",
               "DocumentMoniker": "C:\\Users\\isaac\\OneDrive\\Desktop\\Examen\\Banco-master\\Banco-master\\MODIFICADO\\Examen\\CapaPresentacion\\Notafinal.aspx",
               "RelativeDocumentMoniker": "Examen\\CapaPresentacion\\Notafinal.aspx",

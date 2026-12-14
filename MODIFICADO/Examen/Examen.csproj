@@ -68,7 +68,11 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="basedatos\basedatos.txt" />
+    <Content Include="CapaPresentacion\CatalogoPersonas.aspx" />
+    <Content Include="CapaPresentacion\CatalogoPreguntas.aspx" />
     <Content Include="CapaPresentacion\CatalogoRoles.aspx" />
+    <Content Include="CapaPresentacion\CatalogoTipos.aspx" />
+    <Content Include="CapaPresentacion\CatalogoUsuarios.aspx" />
     <Content Include="CapaPresentacion\Inicio.aspx" />
     <Content Include="CapaPresentacion\Login.aspx" />
     <Content Include="CapaPresentacion\Menu.aspx" />
@@ -78,21 +82,59 @@
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CapaDatos\ExamenDatos.cs" />
+    <Compile Include="CapaDatos\Persona.cs" />
+    <Compile Include="CapaDatos\PersonasDatos.cs" />
     <Compile Include="CapaDatos\Pregunta.cs" />
+    <Compile Include="CapaDatos\PreguntasDatos.cs" />
     <Compile Include="CapaDatos\Respuesta.cs" />
     <Compile Include="CapaDatos\Rol.cs" />
     <Compile Include="CapaDatos\RolesDatos.cs" />
+    <Compile Include="CapaDatos\Tipo.cs" />
+    <Compile Include="CapaDatos\TipoDatos.cs" />
     <Compile Include="CapaDatos\Usuario.cs" />
     <Compile Include="CapaDatos\DBconn.cs" />
+    <Compile Include="CapaDatos\UsuariosDatos.cs" />
     <Compile Include="CapaLogica\Examen_Logica.cs" />
+    <Compile Include="CapaLogica\PersonasLogica.cs" />
+    <Compile Include="CapaLogica\PreguntasLogica.cs" />
     <Compile Include="CapaLogica\RolesLogica.cs" />
+    <Compile Include="CapaLogica\TipoLogica.cs" />
     <Compile Include="CapaLogica\UsuariosLogica.cs" />
+    <Compile Include="CapaPresentacion\CatalogoPersonas.aspx.cs">
+      <DependentUpon>CatalogoPersonas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoPersonas.aspx.designer.cs">
+      <DependentUpon>CatalogoPersonas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoPreguntas.aspx.cs">
+      <DependentUpon>CatalogoPreguntas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoPreguntas.aspx.designer.cs">
+      <DependentUpon>CatalogoPreguntas.aspx</DependentUpon>
+    </Compile>
     <Compile Include="CapaPresentacion\CatalogoRoles.aspx.cs">
       <DependentUpon>CatalogoRoles.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="CapaPresentacion\CatalogoRoles.aspx.designer.cs">
       <DependentUpon>CatalogoRoles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoTipos.aspx.cs">
+      <DependentUpon>CatalogoTipos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoTipos.aspx.designer.cs">
+      <DependentUpon>CatalogoTipos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoUsuarios.aspx.cs">
+      <DependentUpon>CatalogoUsuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\CatalogoUsuarios.aspx.designer.cs">
+      <DependentUpon>CatalogoUsuarios.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\Inicio.aspx.cs">
       <DependentUpon>Inicio.aspx</DependentUpon>

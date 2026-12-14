@@ -1,14 +1,16 @@
 ﻿
 using System;
-using System.Data;
-using System.Data.SqlClient;
+using System.Collections.Generic;
 using System.Security.Cryptography;
+using System.Text.RegularExpressions;
 using Examen.CapaDatos;
 
 namespace Examen.CapaLogica
 {
     public class UsuariosLogica
     {
+        private UsuariosDatos datos = new UsuariosDatos();
+
         public Usuario IniciarSesion(string correo, string contrasena)
         {
             if (string.IsNullOrWhiteSpace(correo) ||
@@ -17,39 +19,87 @@ namespace Examen.CapaLogica
                 return null;
             }
 
-            using (SqlConnection conexion = DBconn.ObtenerConexion())
-            using (SqlCommand comando = new SqlCommand(
-                "usp_Usuario_ObtenerPorCorreo", conexion))
+            Usuario usuario = datos.ObtenerPorCorreo(correo.Trim());
+
+            if (usuario == null)
+                return null;
+
+            if (!usuario.Activo ||
+                !VerificarContrasena(contrasena, usuario.ClaveHash))
             {
-                comando.CommandType = CommandType.StoredProcedure;
+                return null;
+            }
 
-                comando.Parameters.Add("@Correo", SqlDbType.VarChar, 150)
-                    .Value = correo.Trim();
+            usuario.ClaveHash = null;
 
-                conexion.Open();
+            return usuario;
+        }
 
-                using (SqlDataReader lector = comando.ExecuteReader())
-                {
-                    if (!lector.Read())
-                        return null;
+        public List<Usuario> Listar()
+        {
+            return datos.Listar();
+        }
 
-                    string claveHash = lector["ClaveHash"].ToString();
+        public void Insertar(Usuario usuario, string contrasena)
+        {
+            ValidarUsuario(usuario);
 
-                    bool activo = Convert.ToBoolean(lector["Activo"]);
+            if (string.IsNullOrWhiteSpace(contrasena))
+                throw new Exception("La contraseña es obligatoria.");
 
-                    if (!activo || !VerificarContrasena(contrasena, claveHash))
-                        return null;
+            usuario.Correo = usuario.Correo.Trim();
+            usuario.ClaveHash = GenerarHash(contrasena);
 
-                    return new Usuario
-                    {
-                        IdUsuario = Convert.ToInt32(lector["IdUsuario"]),
-                        Correo = lector["Correo"].ToString(),
-                        IdRol = Convert.ToInt32(lector["IdRol"]),
-                        Nombre = lector["Nombre"].ToString(),
-                        Rol = lector["Rol"].ToString(),
-                        Activo = activo
-                    };
-                }
+            datos.Insertar(usuario);
+        }
+
+        public void Modificar(Usuario usuario, string nuevaContrasena = null)
+        {
+            if (usuario == null || usuario.IdUsuario <= 0)
+                throw new Exception("El usuario seleccionado no es válido.");
+
+            ValidarUsuario(usuario);
+
+            usuario.Correo = usuario.Correo.Trim();
+
+            if (!string.IsNullOrWhiteSpace(nuevaContrasena))
+                usuario.ClaveHash = GenerarHash(nuevaContrasena);
+            else
+                usuario.ClaveHash = null;
+
+            datos.Modificar(usuario);
+        }
+
+        public void Eliminar(int idUsuario)
+        {
+            if (idUsuario <= 0)
+                throw new Exception("El usuario seleccionado no es válido.");
+
+            datos.Eliminar(idUsuario);
+        }
+
+        private void ValidarUsuario(Usuario usuario)
+        {
+            if (usuario == null)
+                throw new Exception("Los datos del usuario son obligatorios.");
+
+            if (usuario.IdPersona <= 0)
+                throw new Exception("Debe seleccionar una persona.");
+
+            if (usuario.IdRol <= 0)
+                throw new Exception("Debe seleccionar un rol.");
+
+            if (string.IsNullOrWhiteSpace(usuario.Correo))
+                throw new Exception("El correo es obligatorio.");
+
+            if (usuario.Correo.Trim().Length > 150)
+                throw new Exception("El correo no puede superar los 150 caracteres.");
+
+            if (!Regex.IsMatch(
+                usuario.Correo.Trim(),
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+            {
+                throw new Exception("El correo electrónico no tiene un formato válido.");
             }
         }
 
@@ -104,6 +154,7 @@ namespace Examen.CapaLogica
 
             return diferencia == 0;
         }
+
         public string GenerarHash(string contrasena)
         {
             const int iteraciones = 100000;

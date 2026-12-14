@@ -1,5 +1,4 @@
-﻿
-<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="CatalogoRoles.aspx.cs" Inherits="Examen.CapaPresentacion.CatalogoRoles" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="CatalogoRoles.aspx.cs" Inherits="Examen.CapaPresentacion.CatalogoRoles" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">

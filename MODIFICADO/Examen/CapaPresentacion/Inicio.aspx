@@ -53,11 +53,41 @@
                 </article>
 
                 <asp:Panel ID="pnlAdministracion" runat="server" Visible="false">
+
                     <article class="card">
-                        <h3>Administración</h3>
+                        <h3>Administración de roles</h3>
                         <p>Gestiona los roles registrados en la plataforma.</p>
                         <a href="CatalogoRoles.aspx" class="card-button">Administrar roles</a>
                     </article>
+
+                    <article class="card">
+                        <h3>Administración de tipos</h3>
+                        <p>Gestiona los tipos registrados en la plataforma.</p>
+                        <a href="CatalogoTipos.aspx" class="card-button">Administrar tipos</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Administración de personas</h3>
+                        <p>Registra y administra las personas del sistema.</p>
+                        <a href="CatalogoPersonas.aspx" class="card-button">Administrar personas</a>
+                    </article>
+
+                                        <article class="card">
+                        <h3>Administración de usuarios</h3>
+                        <p>Registra y administra las cuentas de usuario.</p>
+                        <a href="CatalogoUsuarios.aspx" class="card-button">
+                            Administrar usuarios
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Administración de preguntas</h3>
+                        <p>Gestiona las preguntas y sus respuestas.</p>
+                        <a href="CatalogoPreguntas.aspx" class="card-button">
+                            Administrar preguntas
+                        </a>
+                    </article>
+
                 </asp:Panel>
 
             </section>

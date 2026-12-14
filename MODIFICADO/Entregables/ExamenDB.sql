@@ -1920,3 +1920,29 @@ BEGIN CATCH
     THROW;
 END CATCH;
 GO
+
+USE ExamenDB;
+GO
+
+CREATE OR ALTER PROCEDURE usp_Usuario_Listar
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT
+        U.IdUsuario,
+        U.IdPersona,
+        U.IdRol,
+        U.Correo,
+        U.Activo,
+        P.Cedula,
+        P.Nombre,
+        R.Descripcion AS Rol
+    FROM Usuario U
+    INNER JOIN Persona P
+        ON U.IdPersona = P.IdPersona
+    INNER JOIN Roles R
+        ON U.IdRol = R.IdRol
+    ORDER BY U.IdUsuario;
+END;
+GO
