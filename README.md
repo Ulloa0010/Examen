@@ -1,8 +1,5 @@
 # Examen
-Isaac Ulloa Méndez
-Sebastián Rojas Alas
-Jennifer Mata Leon
-Sebastián Alvarez Chavarria
+Isaac Ulloa Méndez, Sebastián Rojas Alas, Jennifer Mata Leon, Sebastián Álvarez Chavarria
 
 <img width="532" height="888" alt="image" src="https://github.com/user-attachments/assets/206b42a1-0d6e-452e-993f-1dedc62d168f" />
 ________________________________________
