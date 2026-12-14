@@ -1,7 +1,30 @@
 # Examen
 # Isaac Ulloa Méndez
 
+<img width="532" height="888" alt="image" src="https://github.com/user-attachments/assets/206b42a1-0d6e-452e-993f-1dedc62d168f" />
+________________________________________
+________________________________________
 
+DECISIONES DE DISEÑO
+1. Organización del proyecto en tres capas
+Decidimos mantener el proyecto organizado en tres carpetas: `CapaPresentacion`, `CapaLogica` y `CapaDatos`, dentro de un mismo proyecto de Visual Studio. Esto permite separar las responsabilidades sin cambiar la estructura que utilizamos durante las clases.
+________________________________________
+2. Uso de procedimientos almacenados
+Decidimos utilizar procedimientos almacenados para las operaciones de la base de datos. De esta manera, las consultas SQL se mantienen en SQL Server y desde C# se envían los parámetros necesarios. Esto facilita el mantenimiento y evita construir consultas concatenando texto.
+________________________________________
+3. Protección de las contraseñas mediante hash
+Decidimos utilizar PBKDF2 con SHA-256 para proteger las contraseñas de los usuarios. En lugar de guardar las claves directamente, almacenamos un hash con una sal y un número de iteraciones. Así, las contraseñas no quedan almacenadas en texto plano.
+________________________________________
+4. Uso de Session para separar los datos de cada usuario
+Decidimos utilizar las sesiones de ASP.NET para mantener la información del usuario autenticado y el estado temporal de su examen. Esto permite que cada estudiante tenga su propio progreso y evita compartir variables estáticas entre diferentes usuarios.
+________________________________________
+5. Guardado de las respuestas durante el examen
+Decidimos guardar las respuestas seleccionadas en la base de datos conforme el estudiante avanza o retrocede entre las preguntas. Así, si vuelve a una pregunta, puede recuperar su respuesta y modificarla sin acumular puntos repetidamente. Además, cada respuesta queda relacionada con el intento correspondiente.
+________________________________________
+________________________________________
+
+HALLAZGOS
+________________________________________
 Problema N.º 1: Inconsistencia entre la base de datos configurada y el script SQL proporcionado
 Ubicación: Web.config (cadena de conexión conexion) y basedatos/basedatos.txt.
 ¿Por qué es un problema?
@@ -132,3 +155,7 @@ Esto limita la cantidad de opciones que puede mostrar cada pregunta y no permite
 Solución propuesta:
 Utilizar un control dinámico, como RadioButtonList, enlazado a los datos obtenidos desde la base de datos. De esta forma, cada pregunta podrá mostrar la cantidad de opciones que tenga registrada.
 ________________________________________
+________________________________________
+
+DECLARACION DEL USO DE LA IA
+Se uso la IA principalmente para ayudar a revisar errores durante el proceso, también para apoyar con lo que es la interfaz del diseño de las paginas para que se vieran ordenadas y más que nada bien equilibradas y no tan atractivas. También fue un asistente el cual ayudo en aconsejar una forma más efectiva o que haga lo mismo de manera más corta.
