@@ -44,13 +44,13 @@
                     <p>Consulta tus calificaciones y el historial de tus exámenes.</p>
                     <a href="Historial.aspx" class="card-button">Consultar</a
                 </article>
-
+                <!--
                 <article class="card">
                     <h3>Menú principal</h3>
                     <p>Accede a las opciones generales de la plataforma.</p>
                     <a href="Menu.aspx" class="card-button">Ver menú</a>
                 </article>
-
+                    -->
                 <asp:Panel ID="pnlAdministracion" runat="server" Visible="false">
 
                     <article class="card">
