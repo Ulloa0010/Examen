@@ -1498,46 +1498,6 @@ GO
 USE ExamenDB;
 GO
 
-ALTER TABLE dbo.Examen
-ADD CONSTRAINT CK_Examen_Consistencia
-CHECK (
-    (
-        Estado = 'En curso'
-        AND FechaFinalizacion IS NULL
-        AND Nota IS NULL
-    )
-    OR
-    (
-        Estado = 'Finalizado'
-        AND FechaFinalizacion IS NOT NULL
-        AND Nota IS NOT NULL
-    )
-);
-GO
-
-USE ExamenDB;
-GO
-
-ALTER TABLE dbo.DetalleExamen
-ADD CONSTRAINT CK_DetalleExamen_Respuesta
-CHECK (
-    (
-        IdRespuesta IS NULL
-        AND EsCorrecta IS NULL
-        AND FechaRespuesta IS NULL
-    )
-    OR
-    (
-        IdRespuesta IS NOT NULL
-        AND EsCorrecta IS NOT NULL
-        AND FechaRespuesta IS NOT NULL
-    )
-);
-GO
-
-USE ExamenDB;
-GO
-
 CREATE OR ALTER PROCEDURE usp_Examen_Iniciar
     @IdUsuario INT
 AS
