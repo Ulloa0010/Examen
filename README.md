@@ -1,5 +1,8 @@
 # Examen
-# Isaac Ulloa Méndez
+Isaac Ulloa Méndez
+Sebastián Rojas Alas
+Jennifer Mata Leon
+Sebastián Alvarez Chavarria
 
 <img width="532" height="888" alt="image" src="https://github.com/user-attachments/assets/206b42a1-0d6e-452e-993f-1dedc62d168f" />
 ________________________________________
@@ -159,3 +162,22 @@ ________________________________________
 
 DECLARACION DEL USO DE LA IA
 Se uso la IA principalmente para ayudar a revisar errores durante el proceso, también para apoyar con lo que es la interfaz del diseño de las paginas para que se vieran ordenadas y más que nada bien equilibradas y no tan atractivas. También fue un asistente el cual ayudo en aconsejar una forma más efectiva o que haga lo mismo de manera más corta.
+________________________________________
+________________________________________
+
+COMO EJECUTAR EL PROYECTO
+________________________________________
+Requisitos previos
+- Visual Studio con soporte para ASP.NET y .NET Framework 4.7.2.
+- SQL Server Express.
+- SQL Server Management Studio (SSMS).
+________________________________________
+Pasos para ejecutar
+1. Abrir SQL Server Management Studio y conectarse a la instancia de SQL Server correspondiente.
+2. Ejecutar el archivo `ExamenDB.sql` para crear la base de datos, sus tablas, relaciones, procedimientos almacenados y datos iniciales.
+3. Abrir la solución del proyecto en Visual Studio.
+4. Verificar que la cadena de conexión llamada `conexion` en el archivo `Web.config` corresponda a la instancia de SQL Server utilizada y a la base de datos `ExamenDB`.
+5. Compilar la solución para comprobar que no existan errores.
+6. Ejecutar el proyecto desde Visual Studio utilizando la página de inicio de sesión.
+
+
