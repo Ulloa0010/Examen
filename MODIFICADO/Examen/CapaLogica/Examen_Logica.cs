@@ -47,5 +47,16 @@ namespace Examen.CapaLogica
         {
             return datos.HistorialAdministrador(idUsuarioAdministrador);
         }
+
+        public DataTable ObtenerRespuestasIncorrectas(int idUsuario, int idExamen)
+        {
+            return datos.ObtenerRespuestasIncorrectas(idUsuario, idExamen);
+        }
+
+        public DataTable ObtenerRevisionRespuestas(int idUsuario, int idExamen)
+        {
+            return datos.ObtenerRevisionRespuestas(idUsuario, idExamen);
+        }
+
     }
 }

@@ -768,3 +768,72 @@ body {
         width: 100%;
     }
 }
+
+
+/* =====================================
+   REVISION DE RESPUESTAS
+===================================== */
+
+.revision-container {
+    margin-top: 35px;
+    text-align: left;
+}
+
+    .revision-container h2 {
+        color: #1e3a5f;
+        font-size: 23px;
+        margin-bottom: 10px;
+    }
+
+    .revision-container p {
+        color: #64748b;
+        margin-bottom: 20px;
+        line-height: 1.5;
+    }
+
+.tabla-revision {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+    .tabla-revision th {
+        background-color: #1e3a5f;
+        color: #ffffff;
+        padding: 14px 12px;
+        text-align: left;
+        font-weight: 600;
+    }
+
+    .tabla-revision td {
+        padding: 13px 12px;
+        border-bottom: 1px solid #e2e8f0;
+        color: #334155;
+        line-height: 1.5;
+    }
+
+    .tabla-revision tr:nth-child(even) {
+        background-color: #f1f5f9;
+    }
+
+    .tabla-revision tr:hover {
+        background-color: #e8f0fa;
+    }
+
+    .tabla-revision tr:last-child td {
+        border-bottom: none;
+    }
+
+@media (max-width: 768px) {
+    .revision-container {
+        overflow-x: auto;
+    }
+
+    .tabla-revision {
+        min-width: 650px;
+    }
+}

@@ -204,5 +204,60 @@ namespace Examen.CapaDatos
 
             return historial;
         }
+
+        public DataTable ObtenerRespuestasIncorrectas(int idUsuario, int idExamen)
+        {
+            DataTable respuestas = new DataTable();
+
+            using (SqlConnection conexion = DBconn.ObtenerConexion())
+            using (SqlCommand comando = new SqlCommand(
+                "usp_Examen_RespuestasIncorrectas", conexion))
+            {
+                comando.CommandType = CommandType.StoredProcedure;
+
+                comando.Parameters.Add("@IdUsuario", SqlDbType.Int)
+                    .Value = idUsuario;
+
+                comando.Parameters.Add("@IdExamen", SqlDbType.Int)
+                    .Value = idExamen;
+
+                conexion.Open();
+
+                using (SqlDataAdapter adaptador = new SqlDataAdapter(comando))
+                {
+                    adaptador.Fill(respuestas);
+                }
+            }
+
+            return respuestas;
+        }
+
+        public DataTable ObtenerRevisionRespuestas(int idUsuario, int idExamen)
+        {
+            DataTable revision = new DataTable();
+
+            using (SqlConnection conexion = DBconn.ObtenerConexion())
+            using (SqlCommand comando = new SqlCommand(
+                "usp_Examen_RevisionRespuestas", conexion))
+            {
+                comando.CommandType = CommandType.StoredProcedure;
+
+                comando.Parameters.Add("@IdUsuario", SqlDbType.Int)
+                    .Value = idUsuario;
+
+                comando.Parameters.Add("@IdExamen", SqlDbType.Int)
+                    .Value = idExamen;
+
+                conexion.Open();
+
+                using (SqlDataAdapter adaptador = new SqlDataAdapter(comando))
+                {
+                    adaptador.Fill(revision);
+                }
+            }
+
+            return revision;
+        }
+
     }
 }

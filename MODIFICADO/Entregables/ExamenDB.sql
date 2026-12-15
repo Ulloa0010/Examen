@@ -13,9 +13,7 @@ GO
 PRINT 'Base de datos ExamenDB preparada correctamente.';
 GO
 
-/* ==========================================
-   1. TABLA: ROLES
-   ========================================== */
+/* ================= 1. TABLA: ROLES  ================= */
 
 CREATE TABLE Roles
 (
@@ -25,9 +23,7 @@ CREATE TABLE Roles
 GO
 
 
-/* ==========================================
-   2. TABLA: TIPO
-   ========================================== */
+/* ================= 2. TABLA: TIPO ================= */
 
 CREATE TABLE Tipo
 (
@@ -37,9 +33,7 @@ CREATE TABLE Tipo
 GO
 
 
-/* ==========================================
-   3. TABLA: PERSONA
-   ========================================== */
+/* ================= 3. TABLA: PERSONA ================= */
 
 CREATE TABLE Persona
 (
@@ -55,9 +49,7 @@ CREATE TABLE Persona
 );
 GO
 
-/* ==========================================
-   4. TABLA: USUARIO
-   ========================================== */
+/* ================= 4. TABLA: USUARIO ================= */
 
 CREATE TABLE Usuario
 (
@@ -79,9 +71,7 @@ CREATE TABLE Usuario
 GO
 
 
-/* ==========================================
-   5. TABLA: PREGUNTA
-   ========================================== */
+/* ================= 5. TABLA: PREGUNTA ================= */
 
 CREATE TABLE Pregunta
 (
@@ -91,9 +81,7 @@ CREATE TABLE Pregunta
 );
 GO
 
-/* ==========================================
-   6. TABLA: RESPUESTA
-   ========================================== */
+/* ================= 6. TABLA: RESPUESTA ================= */
 
 CREATE TABLE Respuesta
 (
@@ -119,9 +107,7 @@ ON Respuesta(IdPregunta)
 WHERE Correcta = 1;
 GO
 
-/* ==========================================
-   7. TABLA: EXAMEN
-   ========================================== */
+/* ================= 7. TABLA: EXAMEN ================= */
 
 CREATE TABLE Examen
 (
@@ -171,9 +157,7 @@ ON Examen(IdUsuario)
 WHERE Estado = 'En curso';
 GO
 
-/* ==========================================
-   8. TABLA: DETALLEEXAMEN
-   ========================================== */
+/* ================= 8. TABLA: DETALLE EXAMEN ================= */
 
 CREATE TABLE DetalleExamen
 (
@@ -215,9 +199,7 @@ GO
 USE ExamenDB;
 GO
 
-/* ==========================================
-   PROCEDIMIENTOS DE ROLES
-   ========================================== */
+/* ================= PROCEDIMIENTOS DE ROLES ================= */
 
 -- 1. Listar roles
 CREATE OR ALTER PROCEDURE usp_Roles_Listar
@@ -309,9 +291,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   PROCEDIMIENTOS DE TIPO
-   ========================================== */
+/* ================= PROCEDIMIENTOS DE TIPO ================= */
 
 -- 5. Listar tipos
 CREATE OR ALTER PROCEDURE usp_Tipo_Listar
@@ -403,9 +383,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   PROCEDIMIENTOS DE PERSONA
-   ========================================== */
+/* ================= PROCEDIMIENTOS DE PERSONA ================= */
 
 -- 1. Listar personas
 CREATE OR ALTER PROCEDURE usp_Persona_Listar
@@ -578,9 +556,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   PROCEDIMIENTOS DE USUARIO
-   ========================================== */
+/* ================= PROCEDIMIENTOS DE USUARIO ================= */
 
 -- 5. Listar usuarios
 CREATE OR ALTER PROCEDURE usp_Usuario_Listar
@@ -801,9 +777,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   PROCEDIMIENTOS DE PREGUNTAS Y RESPUESTAS
-   ========================================== */
+/* ================= PROCEDIMIENTOS DE PREGUNTAS Y RESPUESTAS ================= */
 
 -- 1. Listar preguntas
 CREATE OR ALTER PROCEDURE usp_Pregunta_Listar
@@ -1134,9 +1108,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   GUARDAR O MODIFICAR RESPUESTA
-   ========================================== */
+/* ================= GUARDAR O MODIFICAR RESPUESTA ================= */
 
 USE ExamenDB;
 GO
@@ -1225,9 +1197,7 @@ GO
 USE ExamenDB;
 GO
 
-/* ==========================================
-   FINALIZAR EXAMEN Y CALCULAR NOTA
-   ========================================== */
+/* ================= FINALIZAR EXAMEN Y CALCULAR NOTA ================= */
 
 CREATE OR ALTER PROCEDURE usp_Examen_Finalizar
     @IdUsuario INT,
@@ -1310,9 +1280,7 @@ USE ExamenDB;
 GO
 
 
-/* ==========================================
-   CONSULTAR RESULTADO DE UN EXAMEN
-   ========================================== */
+/* ================= CONSULTAR RESULTADO DE UN EXAMEN ================= */
 
 CREATE OR ALTER PROCEDURE usp_Examen_Resultado
     @IdUsuario INT,
@@ -1356,9 +1324,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   CONSULTAR PREGUNTAS INCORRECTAS
-   ========================================== */
+/* ================= CONSULTAR PREGUNTAS INCORRECTAS ================= */
 
 CREATE OR ALTER PROCEDURE usp_Examen_RespuestasIncorrectas
     @IdUsuario INT,
@@ -1402,9 +1368,7 @@ GO
 USE ExamenDB;
 GO
 
-/* ==========================================
-   HISTORIAL DE EXAMENES DEL ESTUDIANTE
-   ========================================== */
+/* ================= HISTORIAL DE EXAMENES DEL ESTUDIANTE ================= */
 
 CREATE OR ALTER PROCEDURE usp_Examen_HistorialEstudiante
     @IdUsuario INT
@@ -1440,9 +1404,7 @@ BEGIN
 END;
 GO
 
-/* ==========================================
-   HISTORIAL GENERAL DEL ADMINISTRADOR
-   ========================================== */
+/* ================= HISTORIAL GENERAL DEL ADMINISTRADOR ================= */
 
 CREATE OR ALTER PROCEDURE usp_Examen_HistorialAdministrador
     @IdUsuarioAdministrador INT
@@ -1906,3 +1868,4 @@ BEGIN
     ORDER BY U.IdUsuario;
 END;
 GO
+

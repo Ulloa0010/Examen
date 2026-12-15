@@ -69,6 +69,15 @@ namespace Examen.CapaPresentacion
         protected global::System.Web.UI.WebControls.Label lblResultado;
 
         /// <summary>
+        /// Control gvRevision.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.GridView gvRevision;
+
+        /// <summary>
         /// Control btnInicio.
         /// </summary>
         /// <remarks>

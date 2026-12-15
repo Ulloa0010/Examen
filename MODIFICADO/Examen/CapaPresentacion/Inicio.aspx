@@ -40,7 +40,7 @@
                     <a href="Preguntas.aspx" class="card-button">Comenzar</a>
                 </article>
                 <article class="card">
-                    <h3>Mis resultados</h3>
+                    <h3>Resultados</h3>
                     <p>Consulta tus calificaciones y el historial de tus exámenes.</p>
                     <a href="Historial.aspx" class="card-button">Consultar</a
                 </article>

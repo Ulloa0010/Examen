@@ -1,16 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
-using System.Web.UI;
-using System.Web.UI.WebControls;
+﻿
+using System;
 using System.Data;
-
+using System.Web.UI;
+using Examen.CapaLogica;
 
 namespace Examen.CapaPresentacion
 {
     public partial class Notafinal : System.Web.UI.Page
     {
+        private Examen_Logica logica = new Examen_Logica();
+
         protected void Page_Load(object sender, EventArgs e)
         {
             if (Session["IdUsuario"] == null)
@@ -22,7 +21,8 @@ namespace Examen.CapaPresentacion
 
             if (!IsPostBack)
             {
-                if (Session["ResultadoExamen"] == null)
+                if (Session["ResultadoExamen"] == null ||
+                    Session["IdExamen"] == null)
                 {
                     Response.Redirect("Inicio.aspx", false);
                     Context.ApplicationInstance.CompleteRequest();
@@ -30,6 +30,7 @@ namespace Examen.CapaPresentacion
                 }
 
                 MostrarResultado();
+                MostrarRevision();
             }
         }
 
@@ -55,6 +56,18 @@ namespace Examen.CapaPresentacion
                 fila["RespuestasIncorrectas"].ToString();
 
             lblResultado.Text = fila["Resultado"].ToString();
+        }
+
+        private void MostrarRevision()
+        {
+            int idUsuario = Convert.ToInt32(Session["IdUsuario"]);
+            int idExamen = Convert.ToInt32(Session["IdExamen"]);
+
+            DataTable revision =
+                logica.ObtenerRevisionRespuestas(idUsuario, idExamen);
+
+            gvRevision.DataSource = revision;
+            gvRevision.DataBind();
         }
 
         protected void btnInicio_Click(object sender, EventArgs e)
